@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🐍 Python Programming Practicals
 ### Unit-Wise Practical Assignment | Python Fundamentals to Data Visualization
 
@@ -271,3 +272,6 @@ Run each program separately. Follow the on-screen instructions and enter the req
 This repository is prepared for academic practical work. The programs use sample/demo data where applicable. Review the code, understand the logic, and test the programs in your own Python environment before submission.
 
 **Made with Python | Practical Learning • Problem Solving • Data Analysis**
+=======
+# Python-Practical-Priyanshu-RU-25-11052
+>>>>>>> e2837760427315d95ba2c91a8563e1efd28e8f3e
